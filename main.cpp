@@ -32,20 +32,41 @@ void gcd_triple() {
     (void)g;
 }
 
+void integer_sqrt() {
+    int n = 50;
+    int root = 0;
+    while ((root + 1) * (root + 1) <= n) root += 1;
+    (void)root;
+}
+
+void text_contains() {
+    std::string text = "hidden harbor";
+    std::string part = "harbor";
+    bool found = false;
+    for (std::size_t i = 0; i + part.size() <= text.size(); ++i) {
+        bool match = true;
+        for (std::size_t j = 0; j < part.size(); ++j) {
+            if (text[i + j] != part[j]) { match = false; break; }
+        }
+        if (match) { found = true; break; }
+    }
+    (void)found;
+}
+
 extern "C" int swift_haven();
-extern "C" void cobalt_canyon();
-extern "C" void placid_harbor();
-extern "C" void swift_canyon();
-extern "C" void cobalt_haven();
+extern "C" void mellow_harbor();
+extern "C" void radiant_summit();
+extern "C" void swift_boulder();
 
 int main() {
     digit_count();
     pick_max();
     binomial_small();
     gcd_triple();
-    cobalt_canyon();
-    placid_harbor();
-    swift_canyon();
-    cobalt_haven();
+    integer_sqrt();
+    text_contains();
+    mellow_harbor();
+    radiant_summit();
+    swift_boulder();
     return swift_haven();
 }
