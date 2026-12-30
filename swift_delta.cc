@@ -24,15 +24,6 @@ void binomial_small() {
     (void)result;
 }
 
-void gcd_triple() {
-    int a = 24, b = 36, c = 60;
-    int g = a;
-    for (int d = g; d >= 1; --d) {
-        if (a % d == 0 && b % d == 0 && c % d == 0) { g = d; break; }
-    }
-    (void)g;
-}
-
 void integer_sqrt() {
     int n = 50;
     int root = 0;

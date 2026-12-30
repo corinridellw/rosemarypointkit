@@ -8,7 +8,6 @@ int main() {
     swift_delta::digit_count();
     swift_delta::pick_max();
     swift_delta::binomial_small();
-    swift_delta::gcd_triple();
     swift_delta::integer_sqrt();
     swift_delta::text_contains();
     swift_delta::compute_square_pyramidal_number();

@@ -9,7 +9,6 @@ namespace swift_delta {
     void digit_count();
     void pick_max();
     void binomial_small();
-    void gcd_triple();
     void integer_sqrt();
     void text_contains();
     void compute_square_pyramidal_number();
