@@ -5,8 +5,6 @@ extern "C" void radiant_quartz();
 extern "C" void frost_beacon();
 
 int main() {
-    swift_delta::pick_max();
-    swift_delta::binomial_small();
     swift_delta::text_contains();
     swift_delta::clear_lowest_set_bit();
     radiant_quartz();
