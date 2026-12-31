@@ -2,13 +2,6 @@
 
 namespace swift_delta {
 
-void digit_count() {
-    int n = 1234567;
-    int digits = 0;
-    while (n > 0) { digits += 1; n /= 10; }
-    (void)digits;
-}
-
 void pick_max() {
     int a = 17, b = 42, c = 8;
     int m = a;
@@ -22,13 +15,6 @@ void binomial_small() {
     int result = 1;
     for (int i = 1; i <= k; ++i) result = result * (n - k + i) / i;
     (void)result;
-}
-
-void integer_sqrt() {
-    int n = 50;
-    int root = 0;
-    while ((root + 1) * (root + 1) <= n) root += 1;
-    (void)root;
 }
 
 void text_contains() {
