@@ -11,7 +11,6 @@ namespace swift_delta {
     void binomial_small();
     void integer_sqrt();
     void text_contains();
-    void compute_square_pyramidal_number();
     void clear_lowest_set_bit();
 
 }

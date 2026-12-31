@@ -45,15 +45,6 @@ void text_contains() {
     (void)found;
 }
 
-void compute_square_pyramidal_number() {
-    long long pyramid = 0;
-    int layers = 24;
-    for (int k = layers; k >= 1; --k) pyramid += 1LL * k * k;
-    long long closed = 1LL * layers * (layers + 1) * (2 * layers + 1) / 6;
-    (void)pyramid;
-    (void)closed;
-}
-
 void clear_lowest_set_bit() {
     unsigned int flags = 0b10110100u;
     unsigned int cleared = flags & (flags - 1u);
