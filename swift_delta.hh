@@ -8,6 +8,8 @@ namespace swift_delta {
 
     void text_contains();
     void clear_lowest_set_bit();
+    void compute_square_pyramidal_number();
+    void compute_bell_number();
 
 }
 
