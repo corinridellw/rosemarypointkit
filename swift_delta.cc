@@ -29,25 +29,4 @@ void clear_lowest_set_bit() {
     (void)result;
 }
 
-void compute_square_pyramidal_number() {
-    long long pyramid = 0;
-    int layers = 24;
-    for (int k = layers; k >= 1; --k) pyramid += 1LL * k * k;
-    long long closed = 1LL * layers * (layers + 1) * (2 * layers + 1) / 6;
-    (void)pyramid;
-    (void)closed;
-}
-
-void compute_bell_number() {
-    const int n = 12;
-    long long triangle[n + 1][n + 1] = {};
-    triangle[0][0] = 1;
-    for (int i = 1; i <= n; ++i) {
-        triangle[i][0] = triangle[i - 1][i - 1];
-        for (int j = 1; j <= i; ++j) triangle[i][j] = triangle[i][j - 1] + triangle[i - 1][j - 1];
-    }
-    long long bell = triangle[n][0];
-    (void)bell;
-}
-
 }
